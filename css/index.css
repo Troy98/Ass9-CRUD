@@ -1,0 +1,376 @@
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  /* border: black 1px solid; */
+}
+
+body {
+  background-color: #f5f5f5;
+}
+
+/* -------------------navbar------------------------- */
+.btn-color {
+  background-image: linear-gradient(to right, #7a26fd, #4a2cf7);
+  color: #fff;
+  transition: transform 0.2s;
+}
+
+.btn-color:hover {
+  color: white;
+  box-shadow: 0px 2px 7px #7826fd47;
+  transform: translateY(-2px);
+}
+
+span.span-color {
+  color: #7a26fd;
+}
+
+nav .nav-image {
+  width: 40px;
+}
+
+span.change-position {
+  width: 50px;
+  height: 50px;
+  text-align: center;
+  border-radius: 15px;
+  font-size: 22px;
+}
+/* --------------------------- */
+.modal {
+  padding-top: 20px;
+  backdrop-filter: blur(4px);
+}
+
+.profile-pic {
+  width: 110px;
+  height: 110px;
+  background: linear-gradient(90deg, #2d7dff, #185bc6);
+}
+
+.change-btn {
+  border-radius: 12px;
+  font-weight: 500;
+  background-color: #f5f5f5;
+}
+
+.change-btn:hover {
+  background-color: #c4c4c4;
+}
+
+.btn-primary {
+  background: linear-gradient(to right, #7b25fd, #5936f8);
+  padding: 10px 18px;
+  border-radius: 12px;
+}
+
+.btnstyle {
+  padding: 10px 18px;
+  width: 90%;
+}
+
+.btn-cancel {
+  background-color: rgba(203, 203, 203, 0.477);
+}
+
+.btn-cancel:hover {
+  background-color: rgba(203, 203, 203, 0.777);
+}
+
+/* -------------------section 1------------------------- */
+
+.card-w {
+  box-shadow: 0px 2px 5px rgba(110, 110, 110, 0.378);
+  background: #ffffff;
+  border: none;
+}
+
+.card-w:hover {
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.226);
+}
+
+span.icon-color {
+  background: #2171ff;
+  width: 35%;
+  height: 50px;
+}
+
+span.icon2 {
+  background-image: linear-gradient(-270deg, #ffc107, #ff8000);
+}
+
+span.icon3 {
+  background-color: #f50a3c;
+}
+
+.card-title-font {
+  font-size: 12px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #6c757d;
+  font-size: 18px;
+  pointer-events: none;
+}
+
+.form-control:focus {
+  border-color: #c105ff;
+  box-shadow: 0 0 0 0;
+}
+
+.form-select:focus {
+  border-color: #c105ff;
+  box-shadow: 0 0 0 0;
+}
+
+/* ------------------------ */
+
+.book-bg {
+  background-color: rgba(228, 228, 228, 0.356);
+  width: 30%;
+  height: 80px;
+}
+
+/* -------------------- */
+
+.card-shadow {
+  box-shadow: 0px 5px 5px rgba(173, 173, 173, 0.226);
+}
+
+.top-card {
+  background-color: #fff8ed;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  box-shadow: 0 0 10px rgba(128, 128, 128, 0.226);
+}
+
+.tc-color {
+  background-color: #fef2f2;
+}
+
+span.icon-color2 {
+  width: 15%;
+  height: 50px;
+}
+
+/* for js */
+
+.mycard {
+  box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.226);
+}
+
+.mycard:hover {
+  box-shadow: 0px 2px 5px rgba(110, 110, 110, 0.378);
+}
+
+.profile-pic2 {
+  width: 65px;
+  height: 65px;
+  /* background: linear-gradient(90deg, #2D7DFF, #185bc6); */
+}
+
+.change-pos1 {
+  top: -7px;
+  right: -7px;
+}
+
+.change-pos2 {
+  bottom: 10px;
+  right: -7px;
+}
+
+.phone-bg {
+  background-color: #dbeafe;
+}
+
+.color-purple {
+  color: #7a26fd;
+  background-color: #ede9fe;
+}
+
+.color-green {
+  color: #16a34a;
+  background-color: #d0fae5;
+}
+
+.mybadge {
+  font-size: 12px;
+}
+
+.emrgency-bg {
+  background-color: #fce0e2;
+}
+
+.my-middle-card {
+  margin-top: -10px;
+}
+
+.my-bottom-card {
+  background-color: rgba(238, 238, 238, 0.499);
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+.star-logo:hover {
+  background-color: rgb(232, 232, 232);
+  color: #ffc107;
+  cursor: pointer;
+}
+
+.heart-logo:hover {
+  background-color: rgb(232, 232, 232);
+  color: red;
+  cursor: pointer;
+}
+
+.pen-logo:hover {
+  background-color: rgba(157, 167, 255, 0.453);
+  color: rgb(28, 28, 150);
+  cursor: pointer;
+}
+
+.delete-logo:hover {
+  background-color: rgba(245, 186, 186, 0.478);
+  color: red;
+  cursor: pointer;
+}
+
+.phone-hover:hover {
+  background-color: #bbf5d8;
+  cursor: pointer;
+}
+.email-hover:hover {
+  background-color: #ede9fe;
+  color: rgb(255, 200, 0);
+  cursor: pointer;
+}
+
+.card-hover,
+.card-hover2 {
+  background-color: #f5f5f5;
+}
+
+.card-hover:hover {
+  background-color: #fff8ed;
+  cursor: pointer;
+}
+
+.card-hover2:hover {
+  background-color: #fef2f2;
+  cursor: pointer;
+}
+
+.card-hover:hover .card-badge-hover {
+  background-color: #0bc08a;
+  color: white;
+  cursor: pointer;
+}
+
+.card-badge-hover2 {
+  background-color: #ffe6e9;
+  color: #e74c3c;
+  cursor: pointer;
+}
+
+.card-hover2:hover .card-badge-hover2 {
+  background-color: #e74c3c;
+  color: white;
+  cursor: pointer;
+}
+
+@media screen and (min-width: 576px) {
+  body {
+    padding: 10px;
+  }
+  .mycard {
+    width: 100%;
+    margin-left: 0px;
+  }
+  span.icon-color {
+    width: 22%;
+  }
+  .book-bg {
+    width: 20%;
+  }
+  span.icon-color2 {
+    width: 10%;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .mycard {
+    width: 105%;
+    margin-left: -10px;
+  }
+  .nav-icons span {
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .nav-icons span:hover {
+    background-color: rgba(204, 204, 204, 0.437);
+  }
+  button.width-screens {
+    width: 150px;
+  }
+  span.icon-color {
+    width: 25%;
+  }
+  .book-bg {
+    width: 15%;
+  }
+  span.icon-color2 {
+    width: 7%;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .mycard {
+    width: 100%;
+    margin-left: 2px;
+  }
+
+  span.icon-color {
+    width: 20%;
+  }
+  .book-bg {
+    width: 10%;
+  }
+  span.icon-color2 {
+    width: 6%;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .mycontainer-xl {
+    width: 95%;
+  }
+  .left-side {
+    width: 70%;
+  }
+  .mycard {
+    width: 100%;
+    margin-left: -10px;
+  }
+
+  .right-side {
+    margin-left: 30px;
+    width: 30%;
+  }
+  span.icon-color {
+    width: 15%;
+  }
+  .book-bg {
+    width: 12%;
+  }
+  span.icon-color2 {
+    width: 15%;
+  }
+}
